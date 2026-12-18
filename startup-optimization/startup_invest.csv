@@ -1,0 +1,9 @@
+Project,Capital ($M),Sector,Risk,Duration,Expected return ($M)
+A,15,IT,Low,2,45
+B,18,Healthcare,Low,3,50
+C,21,Industrials,Medium,4,55
+D,17,Energy,Medium,2,42
+E,24,IT,High,5,65
+F,16,Consumer,Low,3,42
+G,30,Healthcare,High,4,80
+H,11,Industrials,Medium,4,30

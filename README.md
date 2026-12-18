@@ -1,27 +1,62 @@
-# Luis Nunez | Selected Coding Samples
+# Luis Nunez | Technical project portfolio
 
-**Quantitative research · Python · Stata · Reproducible analytical workflows**
+**Python · C++ · Java · Stata · Quantitative research · Data science · Optimization**
 
-This collection is a curated companion to my [professional portfolio](https://lanunez1.github.io/Coding-Portfolio/). It includes selected excerpts and adaptations of existing academic and analytical work, with small fictional inputs where the original data cannot be redistributed or reproduced. Its purpose is to make implementation logic inspectable, not to reproduce every project or claim sole authorship of collaborative or AI-assisted material.
+[Professional portfolio](https://lanunez1.github.io/Coding-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/luis-nunez-cortes/) · [Validation and provenance](VALIDATION.md)
 
-## Samples
+This repository makes the source code behind my academic and analytical work accessible for technical review. Open any **Source code** link below to read the implementation directly in GitHub. Project folders include setup instructions and, where verified, actual execution output. No private research datasets or internship records are published.
 
-| Sample | Main code | What it demonstrates | Validation |
+## Software engineering
+
+| Project | Source code | What the implementation does | Evidence |
 | --- | --- | --- | --- |
-| [Netflix catalog EDA](netflix-eda/) | [Selected notebook](netflix-eda/selected_analysis.ipynb) · [Runnable script](netflix-eda/run_sample.py) | Pandas aggregation, time fields, exploratory plots | Python script and selected notebook cells executed on a synthetic fixture |
-| [College Scorecard extractor](scorecard-extractor/) | [Extractor](scorecard-extractor/extract.py) | ZIP/CSV streaming, schema alignment, annual coverage | Local fictional archive extracted; counts and missing-value handling checked |
-| [Higher education econometrics](stata-econometrics/) | [Actual excerpt](stata-econometrics/source_excerpt.do) · [Synthetic demo](stata-econometrics/synthetic_demo.do) | Sample selection, fixed effects, clustered SE, robustness | Fixture verified; Stata unavailable, do-file not run |
-| [MarketCast forecasting](marketcast/) | [Forecasting functions](marketcast/forecasting.py) · [Offline demo](marketcast/demo.py) | Rolling chronological evaluation, ARIMA, naive benchmark, MAE | Syntax checked; prior documented synthetic run, current run not repeated |
-| [Sales simulation](simulation/) | [Simulation](simulation/simulation.py) · [Seeded wrapper](simulation/seeded_demo.py) | Monte Carlo method, random demand, aggregate summary | Seeded execution verified: 10,000 simulated weeks |
+| [C++ creature catalog](cpp-catalog/) | [Main program](cpp-catalog/Nunez_PokemonTP1.cpp) · [Base class](cpp-catalog/Pokemon.h) · [Subclass](cpp-catalog/GrassPokemon.cpp) | Multi-file OOP application, CSV parsing, inheritance, polymorphism, search, filtering, comparison | [Compiled and executed](cpp-catalog/execution.txt); 151 fictional records loaded |
+| [Java football squad builder](java-squad-builder/) | [Main program](java-squad-builder/Main.java) · [Player class](java-squad-builder/CPlayer.java) · [Goalkeeper](java-squad-builder/CGoalkeeper.java) | Complete 17-file application, abstract classes, position scoring, validated input, roster search, player comparison and squad assembly | Full source; 120 fictional records; public adaptation not recompiled here |
 
-## Run the verified Python examples
+## Operations research & optimization
 
-Use Python 3.12 (tested) in the repository root.
+| Project | Source code | Model and methods | Verified demonstration |
+| --- | --- | --- | --- |
+| [Startup investment optimization](startup-optimization/) | [Full program](startup-optimization/main.py) · [Input](startup-optimization/startup_invest.csv) | Mixed-integer programming, capital, sector and risk constraints | [Two solved scenarios](startup-optimization/execution.txt) |
+| [Bond portfolio allocation](bond-allocation/) | [Full program](bond-allocation/main.py) · [Input](bond-allocation/portfolio.csv) | Linear programming, weighted credit quality and maturity constraints | [Optimal allocation](bond-allocation/execution.txt) |
+| [Distribution routing](routing-optimization/) | [Full program](routing-optimization/main.py) · [Input](routing-optimization/ohadi_routing.csv) | Binary set partitioning, vehicle capacity, route coverage | [485 vs 580 miles](routing-optimization/execution.txt) |
+| [Gasoline blending](gasoline-blending/) | [Full program](gasoline-blending/blending.py) | Linear programming, recipe allocation, quality and supply constraints | [Optimal blend and quality checks](gasoline-blending/execution.txt) |
+
+All figures above are computed on fictional demonstration data, not actual investment, transport or commercial results.
+
+## Data analysis, forecasting & research
+
+| Project | Source code | Methods | Evidence |
+| --- | --- | --- | --- |
+| [Netflix catalog EDA](netflix-eda/) | [Full original notebook code](netflix-eda/full_source.ipynb) · [Runnable selected analysis](netflix-eda/run_sample.py) | Data cleaning, aggregation, catalog composition, temporal patterns and exploratory graphics | Selected analysis verified; original notebook not runnable end-to-end as supplied |
+| [College Scorecard extraction](scorecard-extractor/) | [Full original notebook code](scorecard-extractor/full_source.ipynb) · [Portable extractor](scorecard-extractor/extract.py) | ZIP/CSV streaming, schema alignment and coverage validation | Local synthetic fixture tested |
+| [Higher education econometrics](stata-econometrics/) | [Complete replication do-file](stata-econometrics/analysis.do) · [Synthetic demo](stata-econometrics/synthetic_demo.do) | Cohort filtering, fixed effects, clustered SE and robustness analysis | Full do-file available; Stata runtime and source data not included |
+| [MarketCast stock forecasting](marketcast/) | [Full forecasting module](marketcast/forecasting.py) · [Offline demo](marketcast/demo.py) | ARIMA, rolling out-of-sample evaluation, naive baseline, MAE | Previously documented synthetic run; current runtime missing dependencies |
+| [Monte Carlo sales simulation](simulation/) | [Full simulation](simulation/simulation.py) · [Seeded demo](simulation/seeded_demo.py) | Demand simulation, reproducible seeds, aggregate outcomes | 10,000 simulated weeks verified |
+
+## Example execution output
+
+The distribution routing program solves both an unconstrained and a capacity-constrained scenario, with the same invented demand and routes.
+
+```text
+Capacity: None  | miles: 485.0 | routes: ['R5', 'R6']
+Capacity: 27000 | miles: 580.0 | routes: ['R7', 'R8']
+```
+
+[Inspect the actual solver](routing-optimization/main.py) · [Read the verified output](routing-optimization/execution.txt)
+
+## Run the projects
+
+Clone or download the repository using GitHub's **Code** button. For Python 3.12, from the root directory:
 
 ```bash
 python -m venv .venv
 # Activate the virtual environment for your platform.
 python -m pip install -r requirements.txt
+python startup-optimization/main.py
+python bond-allocation/main.py
+python routing-optimization/main.py
+python gasoline-blending/blending.py
 python netflix-eda/run_sample.py
 python scorecard-extractor/make_fixture.py
 python scorecard-extractor/extract.py scorecard-extractor/output/fixture.zip
@@ -29,17 +64,13 @@ python simulation/seeded_demo.py
 python -m unittest discover -s tests -v
 ```
 
-Stata and forecasting have additional runtime/dependency requirements and validation limits listed in the individual sample directories.
+For Java and C++, follow the build commands in their respective project folders. MarketCast requires additional dependencies; Stata requires a licensed runtime.
 
-## Provenance & interpretation
+## Provenance and limitations
 
-- The Netflix notebook preserves selected source cells; the run harness and synthetic input are later AI-assisted portability changes.
-- The Scorecard sample preserves the core extraction loop of the existing AI-assisted research-support notebook. The local archive interface and fictional fixture are later edits.
-- The Stata code derives from the December 2026 collaborative research by Luis A. Nunez, Lucas Estrada and Luka Pilipovic. The original replication materials benefited from AI assistance; the standalone fictional demo is an adaptation, not the actual study or its full code.
-- MarketCast and sales simulation are adaptations from supplied coursework/notebooks, with AI-assisted development or editing. Original-source attribution is maintained; no claim of sole original authorship is made.
+- This collection includes full source programs, full code-only archival notebooks, and selected executable adaptations of existing academic projects, with AI-assisted development or editing. Original-source and collaboration attribution is maintained within each project.
+- The econometrics research was collaborative work by Luis A. Nunez, Lucas Estrada and Luka Pilipovic. Its replication materials benefited from AI assistance. The stand-alone synthetic demo is not the actual study.
+- Original course materials and private institutional, research and client records remain excluded. The public fixtures use invented numerical scenarios, names and attributes. Archival notebooks omit saved outputs and retain known limitations.
+- [Validation record](VALIDATION.md) distinguishes newly tested programs from those that need additional software or private inputs. 
 
-Original proprietary course documents, full notebooks, private datasets, institutional/client records, research papers, credentials, and third-party materials not needed for these excerpts are excluded. The fictional data are for verifying program behavior, not for making empirical, financial, policy or business claims. Historical results on the portfolio remain explicitly identified as reported or previously documented.
-
-All rights reserved for original material owned by Luis Nunez; this statement does not claim rights over third-party, collaborative or AI-generated material. No additional redistribution license is granted. Applicable GitHub terms and legal exceptions remain unaffected.
-
-**Contact:** [LinkedIn](https://www.linkedin.com/in/luis-nunez-cortes/) · [Portfolio](https://lanunez1.github.io/Coding-Portfolio/)
+All rights reserved for original material owned by Luis Nunez; no claim is made to third-party or collaborative content and no additional redistribution license is granted.

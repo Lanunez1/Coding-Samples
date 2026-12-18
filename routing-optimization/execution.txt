@@ -1,0 +1,3 @@
+$ python main.py
+Capacity: None | miles: 485.0 | routes: ['R5', 'R6']
+Capacity: 27000 | miles: 580.0 | routes: ['R7', 'R8']

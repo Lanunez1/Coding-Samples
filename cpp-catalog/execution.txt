@@ -1,0 +1,41 @@
+Verified terminal output; scripted input: 2, 25, 5, 25, 6, 6
+
+Welcome to Pokemon CPP!!!
+151 Pokemon loaded!
+Demo Creature 001 type: Grass
+Demo Creature 004 type: Fire
+Demo Creature 007 type: Water
+
+1. Display all Pokemon
+2. Search Pokemon by Pokedex number
+3. Search Pokemon by name
+4. Filter Pokemon by primary type
+5. Compare two Pokemon
+6. Exit
+Select an option: Enter Pokedex number (1-151): Pokemon #25: Demo Creature 025
+   Primary Type: Bug
+   HP: 92
+   Attack: 44
+   Defense: 61
+   Special Attack: 78
+   Special Defense: 95
+   Speed: 47
+   Base Stat Total: 417
+
+1. Display all Pokemon
+2. Search Pokemon by Pokedex number
+3. Search Pokemon by name
+4. Filter Pokemon by primary type
+5. Compare two Pokemon
+6. Exit
+Select an option: Enter first Pokedex number (1-151): Enter second Pokedex number (1-151): Demo Creature 025: 417
+Demo Creature 006: 365
+Demo Creature 025 has the higher base stat total
+
+1. Display all Pokemon
+2. Search Pokemon by Pokedex number
+3. Search Pokemon by name
+4. Filter Pokemon by primary type
+5. Compare two Pokemon
+6. Exit
+Select an option: Goodbye!

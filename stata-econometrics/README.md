@@ -13,3 +13,7 @@ python stata-econometrics/make_fixture.py
 ```
 
 Then open Stata 16+ in the `stata-econometrics` directory and run `do synthetic_demo.do`. The demo illustrates baseline and common-sample models at three earnings horizons, state and cohort fixed effects, university-clustered errors, a joint slope test, and a spending-exclusion sensitivity check. **Stata is not available in the preparation environment; the do-file has been reviewed but not execution-verified.** The fixture generator was tested. The study’s reported results are on the [case study](https://lanunez1.github.io/Coding-Portfolio/projects/education.html).
+
+## Complete analysis source
+
+[Open the full original research replication script](analysis.do). The complete do-file is provided for inspection, including original model specifications and additional analyses. The private research dataset is not included; the full script has not been executed here. Use the synthetic demo separately.

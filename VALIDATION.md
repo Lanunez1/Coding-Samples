@@ -19,3 +19,13 @@ MarketCast was syntax-checked; statsmodels unavailable in the current environmen
 No original datasets, access tokens, full research paper, original course notebooks, saved notebook outputs, or third-party datasets are included. The only bundled CSV is the explicitly artificial Netflix fixture. The Scorecard and Stata fixtures are generated locally.
 
 Each source README identifies source and assistance limitations. Review the actual code before submitting it to an evaluator and do not claim that collaborative or assisted code is entirely independent work.
+
+## Expanded source portfolio
+
+Four existing optimization implementations were tested with newly invented scenario inputs (SciPy 1.17.0); each solver returned success and passed its own feasibility checks. Their exact console outputs are linked from the project pages. C++ compiled with `g++ -std=c++11 -Wall -Wextra`; the public catalog loaded 151 fictional entries, looked up a creature and compared two creatures successfully.
+
+The Java program includes all 17 source files. The 120 roster rows are freshly invented; the current environment has a Java runtime but no JDK compiler, so the public version was not rerun.
+
+The complete Stata replication script and full code-only Netflix and Scorecard notebooks are now supplied for inspection, without original data or stored outputs. The Netflix notebook contains known uncorrected original cell issues. The current full forecasting module includes an optional live-download helper and has not been rerun.
+
+The earlier scope statement above describes the initial five-sample release; the expanded release also contains fictional CSVs for the optimization and C++ programs and full archival code cells.

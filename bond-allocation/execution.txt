@@ -1,0 +1,7 @@
+$ python main.py
+Objective: 61.66666666666669 | allocated: 10.000000000000004
+Bond
+A    0.666667
+B    5.333333
+C    4.000000
+Weighted quality: 1.4000000000000001 | weighted maturity: 5.0

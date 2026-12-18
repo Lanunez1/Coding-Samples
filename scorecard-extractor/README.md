@@ -12,3 +12,7 @@ python scorecard-extractor/extract.py scorecard-extractor/output/fixture.zip
 Expected fixture results: two annual files, four fictional institution-year rows, nonmissing instructional spending counts of one in each year. Synthetic fixture only; live acquisition, real data completeness, and downstream regression readiness are not verified. No original research dataset is included.
 
 [Portfolio case study](https://lanunez1.github.io/Coding-Portfolio/projects/scorecard.html)
+
+## Full original source cells
+
+[Open the full code-only notebook](full_source.ipynb). All original code cells are included, with outputs removed. The original inputs are not bundled; the original notebook targets Colab and an external archive; its live download was not repeated. The adjacent portable demo is the validated version.

@@ -13,3 +13,7 @@ python netflix-eda/run_sample.py
 ```
 
 The fixture has eight titles (five Movie, three TV Show) and seven valid addition dates. The script writes charts to `netflix-eda/output/`. On the original notebook, some missing-value, cast/country, and duration logic needs review. Those cells are not included in this sample. The reported historical charts remain in the [case study](https://lanunez1.github.io/Coding-Portfolio/projects/netflix.html).
+
+## Full original source cells
+
+[Open the full code-only notebook](full_source.ipynb). All original code cells are included, with outputs removed. The original inputs are not bundled; the unmodified notebook has known data-cleaning and grouping issues and is not claimed to run end-to-end. The adjacent portable demo is the validated version.

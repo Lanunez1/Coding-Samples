@@ -1,0 +1,7 @@
+Bond,Type,Quality,Maturity,Yield (%)
+A,Muni,1,3,4.5
+B,Gov,1,6,5.0
+C,Corp,2,4,8.0
+D,Agency,1,4,3.9
+E,Corp,3,7,9.0
+F,Muni,1,2,4.2

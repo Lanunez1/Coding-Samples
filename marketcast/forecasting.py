@@ -1,9 +1,31 @@
-# Selected offline forecasting functions from the previously supplied HWK4 notebook.
-# Prior offline synthetic demo adapted with AI assistance.
-# Live data acquisition helper omitted to avoid network/API requirements.
+# Extracted from HWK4.ipynb; publication permission confirmed by repository owner.
 import pandas as pd
 from statsmodels.tsa.arima.model import ARIMA
 from sklearn.metrics import mean_absolute_error
+
+
+def get_stock_data(ticker="AAPL", period="5y"):
+    import yfinance as yf
+    data = yf.download(
+        ticker,
+        period=period,
+        interval="1d",
+        auto_adjust=True,
+        progress=False
+    )
+
+    if data.empty:
+        raise ValueError("No stock data found. Check the ticker symbol.")
+
+    close = data["Close"]
+
+    if isinstance(close, pd.DataFrame):
+        close = close.iloc[:, 0]
+
+    close = close.dropna()
+    close.name = "Close"
+
+    return close
 
 
 def evaluate_forecasts(close, test_size=60, order=(1, 1, 1)):

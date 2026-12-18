@@ -1,0 +1,3 @@
+$ python main.py
+Maximum return | capital: 100.0 | expected return: 272.0 | selected: ['A', 'B', 'C', 'F', 'G']
+Minimum capital | capital: 73.0 | expected return: 202.0 | selected: ['A', 'B', 'E', 'F']

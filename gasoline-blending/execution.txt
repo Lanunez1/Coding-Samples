@@ -1,0 +1,17 @@
+$ python blending.py
+Optimal profit: 2,038,333.33
+Regular: 55,000 units, octane 87.00
+  C1: 46,666.67
+  C2: 5,833.33
+  C3: 1,944.44
+  C4: 555.56
+Plus: 45,000 units, octane 90.00
+  C1: 0.00
+  C2: 22,500.00
+  C3: 22,500.00
+  C4: 0.00
+Premium: 25,000 units, octane 92.00
+  C1: 0.00
+  C2: 0.00
+  C3: 5,555.56
+  C4: 19,444.44
