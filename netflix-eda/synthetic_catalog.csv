@@ -1,0 +1,9 @@
+show_id,type,title,release_year,date_added,rating
+S001,Movie,Fixture film A,2018,2021-01-02,PG
+S002,TV Show,Fixture series B,2020,2021-07-05,TV-PG
+S003,Movie,Fixture film C,2019,2021-07-11,PG-13
+S004,Movie,Fixture film D,2018,2021-10-06,R
+S005,TV Show,Fixture series E,2018,2021-01-22,TV-14
+S006,Movie,Fixture film F,2021,2021-12-03,PG
+S007,TV Show,Fixture series G,2020,,TV-PG
+S008,Movie,Fixture film H,2019,2021-07-31,PG-13
